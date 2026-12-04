@@ -149,7 +149,10 @@ def test_residue():
     assert is_nthpow_residue(2, 1, 5)
 
     #issue 10816
-    assert is_nthpow_residue(1, 0, 1) is False
+    assert is_nthpow_residue(1, 0, 1) is True
+    assert is_nthpow_residue(0, 0, 1) is True
+    assert is_nthpow_residue(5, 0, 1) is True
+    assert is_nthpow_residue(0, 0, 2) is False
     assert is_nthpow_residue(1, 0, 2) is True
     assert is_nthpow_residue(3, 0, 2) is True
     assert is_nthpow_residue(0, 1, 8) is True
